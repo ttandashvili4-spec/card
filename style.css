@@ -1,0 +1,150 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-image: url("bg-main-desktop.png");
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: contain;
+    padding: 0;
+    margin: 0;
+}
+
+.main {
+    background-color: white;
+}
+
+.rd {
+    width: 250px;
+    height: 150px;
+    border-radius: 5px;
+
+}
+
+.cad {
+    position: relative;  
+}
+.circle {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    top: 20px;    
+    left: 20px;  
+}
+
+.smallcircle{
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    top: 28px;    
+    left: 53px;  
+}
+
+.numbas{
+    position: absolute;
+    top: 65px;
+    left: 28px;
+    font-size: 22px;
+    color: white;
+}
+
+.ppp{
+    position: absolute;
+    top: 123px;
+    left: 15px;
+    font-size: 12px;
+    color: white;
+}
+
+.ppp1{
+    position: absolute;
+    top: 123px;
+    left: 200px;
+    font-size: 12px;
+    color: white;
+}
+
+.head{
+    position: absolute;
+    top: 90px;
+    left: 140px;
+
+}
+
+.head2{
+    position: absolute;
+    top: 270px;
+    left: 270px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 80px;
+    margin-bottom: 140px;
+}
+
+.f1 input {
+    width: 250px;
+    height: 30px;
+    outline: none;
+    border: 1px solid rgb(189, 189, 189);
+
+}
+
+.f2 input {
+    width: 250px;
+    height: 30px;
+    border: 1px solid rgb(189, 189, 189);
+    outline: none;
+}
+
+.f1 p {
+    color: hsl(278, 68%, 11%);
+}
+
+.f2 p {
+    color: hsl(278, 68%, 11%);
+}
+
+.f3 p {
+    color: hsl(278, 68%, 11%);
+}
+
+.f1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.f3 input {
+    width: 50px;
+    height: 30px;
+    border: 1px solid rgb(189, 189, 189);
+    outline: none;
+}
+
+.f4 input {
+    width: 50px;
+    height: 30px;
+    border: 1px solid rgb(189, 189, 189);
+    outline: none;
+}
+
+.n2 {
+    display: flex;
+    gap: 30px;
+}
+
+.btn {
+    cursor: pointer;
+    outline: none;
+    background-color: hsl(278, 68%, 11%);
+    color: white;
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+}
